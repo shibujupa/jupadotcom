@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>GUMECPU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 style="text-align:center; color:white; margin-top:20px;">🛒 GUMECPU</h1>
+    <p style="text-align:center; color:white;">ยอดเงิน: <span id="balance">0</span> บาท</p>
+  </header>
+<div style="text-align:center; margin: 20px 0;">
+  <input type="text" id="search" placeholder="🔍 ค้นหาสินค้า..." style="padding:10px 15px; width:300px; border-radius:10px; border:none; background:rgba(255,255,255,0.1); color:white; font-size:16px;">
+</div>
+
+<div id="items"></div>
+
+  <main>
+    <!-- กล่องสินค้าทั้งหมดแบบ Grid -->
+    <div id="items"></div>
+  </main>
+
+  <footer style="text-align:center; margin:20px 0;">
+    <button onclick="go('dashboard.html')">🔙 กลับ</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
